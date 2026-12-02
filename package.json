@@ -1,0 +1,17 @@
+{
+  "name": "exodus-fintech",
+  "version": "1.0.0",
+  "description": "Tela responsiva de visão geral do Exodus Fintech - FIAP",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

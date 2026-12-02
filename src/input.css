@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@source "../index.html";
+@theme { --color-gold: #dfbb68; --color-panel: #151515; --color-muted: #aaa69d; }
+@layer base {
+ body { margin:0; background:#0b0b0b; color:#f3efe6; font-family:Arial,Helvetica,sans-serif; }
+ a:focus-visible, summary:focus-visible { outline:2px solid #dfbb68; outline-offset:5px; }
+}
+@layer components {
+ .panel { border-radius:20px; background:#151515; }
+ .eyebrow { color:#aaa69d; font-size:11px; letter-spacing:.05em; text-transform:uppercase; }
+ .nav-item { display:flex; align-items:center; gap:14px; padding:15px 16px; border-radius:14px; color:#aaa69d; }
+ .nav-item svg { width:21px; height:21px; }
+ .nav-active { background:#252116; color:#dfbb68; }
+ .donut { background:conic-gradient(#dfbb68 0 42%,#938b76 42% 70%,#615030 70% 100%); width:166px; height:166px; border-radius:50%; display:grid; place-items:center; }
+ .donut-hole { width:140px; height:140px; border-radius:50%; background:#151515; display:grid; place-content:center; text-align:center; }
+}
